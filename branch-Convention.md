@@ -7,7 +7,7 @@
     - commit에서 label을 붙여주기 때문에 feat으로 통일한다.
     - fix prefix도 사용하지 않느다.(feat/resolvePbxConflict 처럼 사용하는 것으로 충분함.)
 
-논의
+## 논의
 1. feat 대신 닉네임을 붙이는 것은 어떤지? ex) Lance/removeBackButton ( mc3, 사이드에서 적용 중 )
 
 - 느낀 효과
